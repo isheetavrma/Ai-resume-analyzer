@@ -139,7 +139,7 @@ Instead, Selenium-based browser automation is used to:
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/tanisha685/AI-resume-analyzer.git
+git clone [https://github.com/isheetavrma/Ai-resume-analyzer.git](https://github.com/isheetavrma/Ai-resume-analyzer)
 ```
 
 ---
