@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+/resumes.json
+/dataset/
+/assets/124852522.jpeg
+/utils/Admin.png
